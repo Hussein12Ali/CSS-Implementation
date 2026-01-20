@@ -1,0 +1,130 @@
+/* تنسيقات عامة */
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* الكارت الأساسي */
+.course {
+    width: 800px;
+    border: 4px solid black;
+    padding: 20px;
+    position: relative;
+    margin: 0 auto;
+}
+
+/* SALE */
+.course::before {
+    content: "SALE";
+    background-color: #e74c3c;
+    color: white;
+    padding: 5px 20px;
+    font-weight: bold;
+    position: absolute;
+    top: -15px;
+    left: -25px;
+    transform: rotate(-45deg);
+}
+
+/* العنوان */
+.course-title {
+    background-color: transparent;
+    border: 2px solid #0043ff;
+    color: #0043ff;
+    text-align: center;
+    padding: 12px;
+    text-transform: uppercase;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+/* جسم الكورس */
+.course-body::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* الأعمدة */
+.course-float {
+    float: left;
+    width: 50%;
+    box-sizing: border-box;
+}
+
+/* الصورة */
+.course-img {
+    width: 90%;
+    height: auto;
+    display: block;
+}
+
+/* السعر */
+.course-price {
+    font-size: 1.5rem;
+    margin: 0 0 5px;
+}
+
+/* الوصف */
+.course-description {
+    font-size: 0.9rem;
+    color: #555;
+    text-transform: uppercase;
+    line-height: 1.4;
+}
+
+/* الرابط */
+.course-link {
+    color: black;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+/* Roadmap */
+.roadmap-title {
+    margin-bottom: 5px;
+}
+
+/* التاجات */
+.tag {
+    border: 2px solid #ddd;
+    padding: 5px 10px;
+    margin-right: 5px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.tag.html {
+    border-color: orange;
+}
+
+.tag.css {
+    border-color: #0043ff;
+}
+
+.tag.js {
+    border-color: gold;
+}
+
+/* القائمة */
+.course-list-title {
+    margin-top: 0;
+}
+
+.course-list {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+/* زر الكورس */
+.course-button {
+    background-color: #0043ff;
+    color: white;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 1rem;
+}
